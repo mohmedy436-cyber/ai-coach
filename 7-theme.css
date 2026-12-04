@@ -1,0 +1,15 @@
+/* ===== THEME: change the site colors here only ===== */
+:root{
+  --bg:#010f0f;          /* page background (matches the logo background) */
+  --surface:#0a1a19;     /* cards */
+  --surface-2:#10221f;   /* hover / inputs */
+  --border:#1c322f;
+  --text:#ffffff;
+  --muted:#9db3ae;
+  --accent:#b6f21c;      /* lime green from the logo */
+  --accent-dark:#8dd809; /* darker lime */
+  --on-accent:#031009;   /* text on lime buttons */
+  --whatsapp:#25d366;
+  --radius:16px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
